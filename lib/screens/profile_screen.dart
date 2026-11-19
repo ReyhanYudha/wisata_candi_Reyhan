@@ -10,8 +10,8 @@ class ProfileScreen extends StatefulWidget {
 class _ProfileScreenState extends State<ProfileScreen> {
   // TODO: 1. Deklarasikan variabel yang dibutuhkan
   bool isSignedIn = true;
-  String fullName = 'Vincentius Kelvin Liu';
-  String userName = 'Kelvin';
+  String fullName = 'Reyhan';
+  String userName = 'BlackzNub';
   int favoriteCandiCount = 3;
 
   @override
